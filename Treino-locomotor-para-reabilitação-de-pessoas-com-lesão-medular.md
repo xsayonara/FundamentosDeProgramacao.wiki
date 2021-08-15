@@ -3,7 +3,7 @@
 
 
 ***
-A Lesão Medular (LM), responsável por danos neurológicos temporários ou permanentes, é uma das enfermidades com maior índice de morbidade no mundo. Entre os danos causados pela doença estão déficit motor, mudanças sensoriais e disfunção do sistema nervoso autônomo, além de prejuízos sociais e econômicos (PENG, 2021; COPLEY, JAMJOOM, KHAN, 2020).  
+A Lesão Medular (LM), responsável por danos neurológicos temporários ou permanentes, é uma das enfermidades com maior índice de morbidade no mundo. Entre os danos causados pela doença estão déficit motor, mudanças sensoriais e disfunção do sistema nervoso autônomo, além de prejuízos sociais e econômicos (PENG et al., 2021; COPLEY, JAMJOOM, KHAN, 2020).  
 
 O tratamento para reabilitação de pacientes com essa condição envolve equipe multidisciplinar que objetiva minimizar ou prevenir que a lesão se estenda. Entre os métodos utilizados, a terapia física é essencial para fortalecimento e otimização respiratória, cardiovascular e funcionamento muscular dos membros inferiores (COPLEY, JAMJOOM, KHAN, 2020; HUBLI, DIETZ, 2013).
 
