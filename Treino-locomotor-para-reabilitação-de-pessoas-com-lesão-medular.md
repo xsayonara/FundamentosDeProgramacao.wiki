@@ -10,6 +10,7 @@ O tratamento para reabilitação de pacientes com essa condição envolve equipe
 Dentre as técnicas utilizadas para realização da terapia física está o treino locomotor (COPLEY, JAMJOOM, KHAN, 2020), que conta com máquinas como Lokomat® e ZeroG® para auxílio no tratamento. Os equipamentos funcionam através do levantamento dos pacientes, que ficam anexados no robô enquanto a marcha é estimulada. 
 
 ![fonte: https://moodyneuro.org/hocoma-locomat/](https://i.ytimg.com/vi/cXyeXT--Kbs/maxresdefault.jpg)
+fonte: https://moodyneuro.org/hocoma-locomat/
 
 Assim, o projeto visa a construção de hardware e desenvolvimento de software para facilitação do treino locomotor de pessoas com LM.
 Especificamente, objetiva-se:
