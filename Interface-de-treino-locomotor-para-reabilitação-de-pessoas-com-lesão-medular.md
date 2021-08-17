@@ -19,6 +19,9 @@ Especificamente, objetiva-se:
 * Desenvolver software para interação máquina-profissionais que estejam atendendo aos pacientes de LM.
 * Elaborar rotinas de ajuste dos equipamentos.
 
+
+Atividade contextualizada - aula 02
+
 **REFERÊNCIAS**
 
 COPLEY PC, JAMJOO AAB, KHAN S. The management of traumatic spinal cord injuries in adults: a review. _Orthopaedics and Trauma_, 2020. 
